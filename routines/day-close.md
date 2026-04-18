@@ -5,8 +5,13 @@ Before doing anything else, read these files to load context:
 This gives you the full day picture: pre-market scan, orders placed,
 mid-session status.
 
-All API credentials must be read from environment variables only — never from
-a .env file. Required env vars: ALPACA_KEY, ALPACA_SECRET, ALPACA_BASE_URL.
+Load credentials from the .env file at the root of the repository:
+```bash
+pip install -r requirements.txt --quiet
+set -a && source .env && set +a
+mkdir -p logs
+```
+The Python scripts pick up ALPACA_KEY, ALPACA_SECRET, ALPACA_BASE_URL automatically via load_dotenv().
 
 Once you have read the context files:
 

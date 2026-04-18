@@ -3,8 +3,13 @@ Before doing anything else, read these files to load context:
 - memory/guardrails.md
 - memory/trade_log.md (last 80 lines)
 
-All API credentials must be read from environment variables only — never from a .env file.
-Required env vars: TAVILY_API_KEY, ALPACA_KEY, ALPACA_SECRET, ALPACA_BASE_URL.
+Load credentials from the .env file at the root of the repository:
+```bash
+pip install -r requirements.txt --quiet
+set -a && source .env && set +a
+mkdir -p logs
+```
+The Python scripts pick up TAVILY_API_KEY, ALPACA_KEY, ALPACA_SECRET, ALPACA_BASE_URL automatically via load_dotenv().
 
 Once you have read the context files:
 

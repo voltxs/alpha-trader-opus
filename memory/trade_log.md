@@ -34,3 +34,11 @@ Each entry follows this structure:
 | Date | Starting NAV | Ending NAV | Daily P&L | Daily % | Notes |
 |------|-------------|-----------|-----------|---------|-------|
 | 2026-04-18 | — | — | — | — | Initialization |
+
+---
+
+### Market open 2026-04-21 12:40 UTC
+**Account**: NAV=$100,000 | Cash=$100,000 | Positions before=0
+**Orders placed**: 0 bracket orders
+**Skipped**: ALL — market is closed (is_open=false, next_open 2026-04-21T09:30:00-04:00; routine fired ~50 min before open). Also no "Pre-market scan" section exists in trade_log.md for 2026-04-21, so no BUY candidates available even if the market were open. No circuit breaker flagged; halting per guardrails routine.
+**Total deployed**: $0 (0.0% of NAV)

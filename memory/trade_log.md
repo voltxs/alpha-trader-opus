@@ -34,3 +34,5 @@ Each entry follows this structure:
 | Date | Starting NAV | Ending NAV | Daily P&L | Daily % | Notes |
 |------|-------------|-----------|-----------|---------|-------|
 | 2026-04-18 | — | — | — | — | Initialization |
+
+### Weekly recap 2026-W17 — P&L: $0.00 (+0.00%) | Win rate: N/A | Sharpe: N/A (0 trading days, flat NAV $100,000)

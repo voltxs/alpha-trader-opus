@@ -34,3 +34,13 @@ Each entry follows this structure:
 | Date | Starting NAV | Ending NAV | Daily P&L | Daily % | Notes |
 |------|-------------|-----------|-----------|---------|-------|
 | 2026-04-18 | — | — | — | — | Initialization |
+
+---
+
+### Pre-market scan 2026-04-24 10:25 UTC
+**Market status**: OPEN
+**Research**: 30 tickers scanned
+**BUY candidates** (score >= 5.0): NONE — top score ADBE +2.6 (below threshold)
+**AVOID today** (score <= -5.0): NONE
+**Top catalysts**: Adobe released Q2 2026 earnings guidance after beating Q4 2025; Intel surged on a triple analyst upgrade with HSBC setting a Street-high $95 target; Alphabet boosted capex after an earnings beat.
+**Circuit breakers**: NONE — no tickers crossed the +5 entry threshold, so no orders will be placed at the open.
